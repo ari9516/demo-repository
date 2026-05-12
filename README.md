@@ -1,4 +1,4 @@
-# Demo Repository
+# Demo Repository For Collecting Github Badges
 
 A repository to unlock the quickdraw badge in GitHub.
 
