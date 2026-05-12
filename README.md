@@ -1,6 +1,6 @@
 # Demo Repository For Collecting Github Badges
 
-A repository to unlock the quickdraw badge in GitHub.
+A repository to unlock the quickdraw,yolo,pullshark badge in GitHub.
 
 ## Overview
 
