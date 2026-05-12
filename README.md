@@ -50,7 +50,7 @@ This project is currently unlicensed. Feel free to use it for learning and exper
 
 ## Author
 
-Created by [ari9516](https://github.com/ari9516)
+Created by [ari9516](https://github.com/ari9516), ARNAB KUMAR.
 
 ## Support
 
